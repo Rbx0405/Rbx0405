@@ -56,14 +56,6 @@ Here are some areas I’ve worked on:
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishitbutola&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishitbutola&layout=compact&theme=dark)
-
----
-
 ## 🌐 Connect With Me
 
 - 📧 **Email**: rishitbutola10@gmail.com  
